@@ -1,0 +1,19 @@
+Folder PATH listing
+Volume serial number is B823-B27C
+C:.
+¦   structure.txt
+¦   
++---datasets
+¦   +---clean_data
+¦   ¦       clean_customers.csv
+¦   ¦       clean_orders.csv
+¦   ¦       clean_products.csv
+¦   ¦       
+¦   +---raw_data
+¦           customers.csv
+¦           orders.csv
+¦           products.csv
+¦           
++---notebooks
+        data_cleaning_validation.ipynb
+        

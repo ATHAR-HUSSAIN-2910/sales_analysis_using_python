@@ -1,0 +1,251 @@
+Product_ID,Product_Name,Category,Sub_Category,Unit_Price,Unit_Cost
+PROD-2001,Printer_1,Office Supplies,Printer,574.32,450.96
+PROD-2002,Headphones_2,Electronics,Headphones,1103.35,749.83
+PROD-2003,Laptop_3,Electronics,Laptop,250.91,137.2
+PROD-2004,Sofa_4,Furniture,Sofa,105.96,80.51
+PROD-2005,Smartphone_5,Electronics,Smartphone,909.65,648.05
+PROD-2006,Tablet_6,Electronics,Tablet,50.47,39.92
+PROD-2007,Sofa_7,Furniture,Sofa,1252.02,705.77
+PROD-2008,Sofa_8,Furniture,Sofa,289.1,160.46
+PROD-2009,Chair_9,Furniture,Chair,470.28,309.17
+PROD-2010,Smartphone_10,Electronics,Smartphone,659.28,387.24
+PROD-2011,Binder_11,Office Supplies,Binder,925.54,501.5
+PROD-2012,Tablet_12,Electronics,Tablet,452.37,275.9
+PROD-2013,Table_13,Furniture,Table,694.98,511.19
+PROD-2014,Headphones_14,Electronics,Headphones,315.52,206.44
+PROD-2015,Laptop_15,Electronics,Laptop,896.77,460.88
+PROD-2016,Printer_16,Office Supplies,Printer,919.17,506.61
+PROD-2017,Laptop_17,Electronics,Laptop,116.28,91.24
+PROD-2018,Desk_18,Furniture,Desk,1449.14,1076.01
+PROD-2019,Printer_19,Office Supplies,Printer,470.83,249.21
+PROD-2020,Binder_20,Office Supplies,Binder,1032.66,652.69
+PROD-2021,Desk_21,Furniture,Desk,200.62,130.11
+PROD-2022,Table_22,Furniture,Table,70.9,54.79
+PROD-2023,Headphones_23,Electronics,Headphones,402.99,281.59
+PROD-2024,Desk_24,Furniture,Desk,481.33,315.76
+PROD-2025,Tablet_25,Electronics,Tablet,829.13,460.55
+PROD-2026,Headphones_26,Electronics,Headphones,1454.99,1065.84
+PROD-2027,Table_27,Furniture,Table,1410.46,1083.87
+PROD-2028,Sofa_28,Furniture,Sofa,904.89,702.7
+PROD-2029,Notebook_29,Office Supplies,Notebook,150.97,84.36
+PROD-2030,Binder_30,Office Supplies,Binder,86.94,51.96
+PROD-2031,Printer_31,Office Supplies,Printer,595.24,346.08
+PROD-2032,Notebook_32,Office Supplies,Notebook,1246.53,756.68
+PROD-2033,Laptop_33,Electronics,Laptop,435.78,288.84
+PROD-2034,Printer_34,Office Supplies,Printer,228.57,169.29
+PROD-2035,Notebook_35,Office Supplies,Notebook,130.33,103.75
+PROD-2036,Notebook_36,Office Supplies,Notebook,1162.92,650.79
+PROD-2037,Laptop_37,Electronics,Laptop,28.17,20.98
+PROD-2038,Pen_38,Office Supplies,Pen,1066.15,766.24
+PROD-2039,Chair_39,Furniture,Chair,1161.48,606.54
+PROD-2040,Smartphone_40,Electronics,Smartphone,550.53,294.4
+PROD-2041,Tablet_41,Electronics,Tablet,1297.39,891.29
+PROD-2042,Smartphone_42,Electronics,Smartphone,509.73,264.58
+PROD-2043,Binder_43,Office Supplies,Binder,480.25,286.98
+PROD-2044,Tablet_44,Electronics,Tablet,1099.82,760.27
+PROD-2045,Chair_45,Furniture,Chair,1333.07,855.38
+PROD-2046,Chair_46,Furniture,Chair,197.0,140.65
+PROD-2047,Desk_47,Furniture,Desk,1145.96,765.94
+PROD-2048,Headphones_48,Electronics,Headphones,1161.03,752.51
+PROD-2049,Tablet_49,Electronics,Tablet,793.64,498.61
+PROD-2050,Sofa_50,Furniture,Sofa,57.62,30.68
+PROD-2051,Laptop_51,Electronics,Laptop,66.52,45.96
+PROD-2052,Smartphone_52,Electronics,Smartphone,485.25,316.66
+PROD-2053,Table_53,Furniture,Table,1363.2,783.55
+PROD-2054,Tablet_54,Electronics,Tablet,627.37,455.89
+PROD-2055,Smartphone_55,Electronics,Smartphone,358.62,187.59
+PROD-2056,Desk_56,Furniture,Desk,448.83,246.12
+PROD-2057,Pen_57,Office Supplies,Pen,1395.95,1036.4
+PROD-2058,Tablet_58,Electronics,Tablet,957.44,729.03
+PROD-2059,Laptop_59,Electronics,Laptop,1209.43,672.41
+PROD-2060,Notebook_60,Office Supplies,Notebook,1340.99,887.47
+PROD-2061,Desk_61,Furniture,Desk,1215.01,934.13
+PROD-2062,Tablet_62,Electronics,Tablet,490.65,261.52
+PROD-2063,Headphones_63,Electronics,Headphones,357.34,224.46
+PROD-2064,Sofa_64,Furniture,Sofa,1230.66,933.11
+PROD-2065,Chair_65,Furniture,Chair,30.29,19.79
+PROD-2066,Smartphone_66,Electronics,Smartphone,637.77,361.38
+PROD-2067,Smartphone_67,Electronics,Smartphone,197.4,118.69
+PROD-2068,Desk_68,Furniture,Desk,1415.51,845.0
+PROD-2069,Tablet_69,Electronics,Tablet,787.81,560.06
+PROD-2070,Tablet_70,Electronics,Tablet,558.17,441.81
+PROD-2071,Desk_71,Furniture,Desk,1444.42,831.31
+PROD-2072,Headphones_72,Electronics,Headphones,755.93,446.2
+PROD-2073,Headphones_73,Electronics,Headphones,441.56,225.67
+PROD-2074,Pen_74,Office Supplies,Pen,922.16,600.15
+PROD-2075,Tablet_75,Electronics,Tablet,96.19,56.14
+PROD-2076,Notebook_76,Office Supplies,Notebook,1364.23,780.16
+PROD-2077,Smartphone_77,Electronics,Smartphone,234.44,151.64
+PROD-2078,Desk_78,Furniture,Desk,1478.76,846.76
+PROD-2079,Chair_79,Furniture,Chair,1014.76,739.24
+PROD-2080,Pen_80,Office Supplies,Pen,371.7,267.05
+PROD-2081,Tablet_81,Electronics,Tablet,564.32,389.21
+PROD-2082,Pen_82,Office Supplies,Pen,957.62,632.73
+PROD-2083,Headphones_83,Electronics,Headphones,153.63,115.31
+PROD-2084,Binder_84,Office Supplies,Binder,494.75,275.06
+PROD-2085,Laptop_85,Electronics,Laptop,80.35,54.42
+PROD-2086,Sofa_86,Furniture,Sofa,1022.8,516.49
+PROD-2087,Pen_87,Office Supplies,Pen,777.9,441.81
+PROD-2088,Laptop_88,Electronics,Laptop,974.86,538.42
+PROD-2089,Sofa_89,Furniture,Sofa,1042.59,642.26
+PROD-2090,Printer_90,Office Supplies,Printer,1406.36,761.2
+PROD-2091,Binder_91,Office Supplies,Binder,524.78,280.25
+PROD-2092,Table_92,Furniture,Table,1388.55,1059.74
+PROD-2093,Printer_93,Office Supplies,Printer,401.75,280.42
+PROD-2094,Smartphone_94,Electronics,Smartphone,1229.49,819.53
+PROD-2095,Notebook_95,Office Supplies,Notebook,803.88,460.27
+PROD-2096,Chair_96,Furniture,Chair,157.79,121.37
+PROD-2097,Chair_97,Furniture,Chair,1352.62,933.21
+PROD-2098,Tablet_98,Electronics,Tablet,521.76,315.54
+PROD-2099,Table_99,Furniture,Table,1094.41,841.75
+PROD-2100,Printer_100,Office Supplies,Printer,1332.89,978.29
+PROD-2101,Printer_101,Office Supplies,Printer,970.21,509.6
+PROD-2102,Printer_102,Office Supplies,Printer,259.21,199.48
+PROD-2103,Binder_103,Office Supplies,Binder,917.52,461.29
+PROD-2104,Table_104,Furniture,Table,170.18,118.96
+PROD-2105,Printer_105,Office Supplies,Printer,27.49,15.07
+PROD-2106,Table_106,Furniture,Table,832.13,588.79
+PROD-2107,Sofa_107,Furniture,Sofa,984.9,558.71
+PROD-2108,Smartphone_108,Electronics,Smartphone,1074.03,613.46
+PROD-2109,Notebook_109,Office Supplies,Notebook,501.59,363.12
+PROD-2110,Binder_110,Office Supplies,Binder,981.46,740.77
+PROD-2111,Laptop_111,Electronics,Laptop,993.27,665.98
+PROD-2112,Pen_112,Office Supplies,Pen,158.64,96.82
+PROD-2113,Desk_113,Furniture,Desk,412.5,236.44
+PROD-2114,Chair_114,Furniture,Chair,1460.06,902.21
+PROD-2115,Notebook_115,Office Supplies,Notebook,1340.23,923.88
+PROD-2116,Notebook_116,Office Supplies,Notebook,1196.32,778.55
+PROD-2117,Binder_117,Office Supplies,Binder,873.82,566.02
+PROD-2118,Notebook_118,Office Supplies,Notebook,308.96,221.44
+PROD-2119,Desk_119,Furniture,Desk,435.54,220.95
+PROD-2120,Printer_120,Office Supplies,Printer,975.3,539.47
+PROD-2121,Table_121,Furniture,Table,1411.88,1109.99
+PROD-2122,Notebook_122,Office Supplies,Notebook,1374.0,839.58
+PROD-2123,Headphones_123,Electronics,Headphones,42.88,33.38
+PROD-2124,Table_124,Furniture,Table,653.71,516.43
+PROD-2125,Chair_125,Furniture,Chair,1446.16,1093.16
+PROD-2126,Laptop_126,Electronics,Laptop,455.78,280.55
+PROD-2127,Sofa_127,Furniture,Sofa,1279.68,761.51
+PROD-2128,Laptop_128,Electronics,Laptop,270.85,180.67
+PROD-2129,Printer_129,Office Supplies,Printer,1405.51,996.24
+PROD-2130,Pen_130,Office Supplies,Pen,863.69,457.02
+PROD-2131,Headphones_131,Electronics,Headphones,930.21,741.39
+PROD-2132,Chair_132,Furniture,Chair,227.32,149.01
+PROD-2133,Desk_133,Furniture,Desk,1318.51,952.27
+PROD-2134,Pen_134,Office Supplies,Pen,1051.58,747.41
+PROD-2135,Smartphone_135,Electronics,Smartphone,552.05,324.65
+PROD-2136,Binder_136,Office Supplies,Binder,1217.85,904.9
+PROD-2137,Tablet_137,Electronics,Tablet,1303.27,1008.69
+PROD-2138,Binder_138,Office Supplies,Binder,776.79,505.27
+PROD-2139,Smartphone_139,Electronics,Smartphone,1201.48,835.02
+PROD-2140,Pen_140,Office Supplies,Pen,1058.91,782.26
+PROD-2141,Smartphone_141,Electronics,Smartphone,1337.21,804.2
+PROD-2142,Notebook_142,Office Supplies,Notebook,575.86,304.17
+PROD-2143,Tablet_143,Electronics,Tablet,875.85,447.37
+PROD-2144,Pen_144,Office Supplies,Pen,709.09,469.98
+PROD-2145,Printer_145,Office Supplies,Printer,444.08,300.75
+PROD-2146,Laptop_146,Electronics,Laptop,65.14,33.3
+PROD-2147,Printer_147,Office Supplies,Printer,1237.45,752.44
+PROD-2148,Binder_148,Office Supplies,Binder,208.05,136.62
+PROD-2149,Headphones_149,Electronics,Headphones,1159.59,654.87
+PROD-2150,Notebook_150,Office Supplies,Notebook,941.88,495.06
+PROD-2151,Desk_151,Furniture,Desk,96.49,63.63
+PROD-2152,Sofa_152,Furniture,Sofa,820.14,566.9
+PROD-2153,Headphones_153,Electronics,Headphones,1094.62,867.77
+PROD-2154,Sofa_154,Furniture,Sofa,784.12,468.03
+PROD-2155,Notebook_155,Office Supplies,Notebook,1196.88,695.69
+PROD-2156,Pen_156,Office Supplies,Pen,669.68,350.6
+PROD-2157,Tablet_157,Electronics,Tablet,57.52,45.37
+PROD-2158,Desk_158,Furniture,Desk,1257.25,891.13
+PROD-2159,Chair_159,Furniture,Chair,625.25,345.13
+PROD-2160,Table_160,Furniture,Table,251.53,144.65
+PROD-2161,Chair_161,Furniture,Chair,832.86,594.98
+PROD-2162,Notebook_162,Office Supplies,Notebook,997.09,582.28
+PROD-2163,Pen_163,Office Supplies,Pen,1433.2,1033.87
+PROD-2164,Binder_164,Office Supplies,Binder,840.44,574.45
+PROD-2165,Smartphone_165,Electronics,Smartphone,641.01,368.14
+PROD-2166,Smartphone_166,Electronics,Smartphone,546.84,397.75
+PROD-2167,Sofa_167,Furniture,Sofa,41.3,22.09
+PROD-2168,Laptop_168,Electronics,Laptop,88.08,45.12
+PROD-2169,Headphones_169,Electronics,Headphones,1286.08,914.53
+PROD-2170,Chair_170,Furniture,Chair,721.78,382.07
+PROD-2171,Printer_171,Office Supplies,Printer,747.59,479.98
+PROD-2172,Table_172,Furniture,Table,276.34,174.14
+PROD-2173,Headphones_173,Electronics,Headphones,609.79,417.56
+PROD-2174,Tablet_174,Electronics,Tablet,959.94,493.02
+PROD-2175,Tablet_175,Electronics,Tablet,574.43,395.07
+PROD-2176,Pen_176,Office Supplies,Pen,764.64,578.79
+PROD-2177,Headphones_177,Electronics,Headphones,994.87,546.06
+PROD-2178,Headphones_178,Electronics,Headphones,124.44,86.2
+PROD-2179,Notebook_179,Office Supplies,Notebook,59.24,40.03
+PROD-2180,Laptop_180,Electronics,Laptop,1411.54,949.46
+PROD-2181,Headphones_181,Electronics,Headphones,594.49,411.97
+PROD-2182,Chair_182,Furniture,Chair,698.21,463.39
+PROD-2183,Laptop_183,Electronics,Laptop,1413.37,870.4
+PROD-2184,Chair_184,Furniture,Chair,1442.56,1113.09
+PROD-2185,Desk_185,Furniture,Desk,309.77,161.33
+PROD-2186,Laptop_186,Electronics,Laptop,169.15,85.5
+PROD-2187,Notebook_187,Office Supplies,Notebook,159.78,112.63
+PROD-2188,Notebook_188,Office Supplies,Notebook,125.36,74.68
+PROD-2189,Desk_189,Furniture,Desk,1270.42,644.08
+PROD-2190,Chair_190,Furniture,Chair,1225.41,716.32
+PROD-2191,Binder_191,Office Supplies,Binder,194.88,138.17
+PROD-2192,Laptop_192,Electronics,Laptop,950.84,725.72
+PROD-2193,Desk_193,Furniture,Desk,1107.91,821.01
+PROD-2194,Desk_194,Furniture,Desk,437.41,241.99
+PROD-2195,Notebook_195,Office Supplies,Notebook,1130.91,839.19
+PROD-2196,Chair_196,Furniture,Chair,1485.95,926.91
+PROD-2197,Sofa_197,Furniture,Sofa,570.59,418.2
+PROD-2198,Pen_198,Office Supplies,Pen,524.39,408.62
+PROD-2199,Laptop_199,Electronics,Laptop,1290.45,811.3
+PROD-2200,Laptop_200,Electronics,Laptop,1131.29,821.73
+PROD-2201,Pen_201,Office Supplies,Pen,172.62,133.05
+PROD-2202,Pen_202,Office Supplies,Pen,767.77,574.24
+PROD-2203,Printer_203,Office Supplies,Printer,493.67,379.46
+PROD-2204,Desk_204,Furniture,Desk,596.02,299.95
+PROD-2205,Desk_205,Furniture,Desk,1359.97,717.23
+PROD-2206,Smartphone_206,Electronics,Smartphone,492.58,386.68
+PROD-2207,Laptop_207,Electronics,Laptop,1426.9,958.92
+PROD-2208,Smartphone_208,Electronics,Smartphone,955.12,606.06
+PROD-2209,Desk_209,Furniture,Desk,453.95,271.73
+PROD-2210,Printer_210,Office Supplies,Printer,1015.33,736.84
+PROD-2211,Table_211,Furniture,Table,1191.54,878.03
+PROD-2212,Headphones_212,Electronics,Headphones,154.99,100.48
+PROD-2213,Sofa_213,Furniture,Sofa,105.19,69.94
+PROD-2214,Sofa_214,Furniture,Sofa,673.47,516.09
+PROD-2215,Smartphone_215,Electronics,Smartphone,539.35,288.62
+PROD-2216,Smartphone_216,Electronics,Smartphone,231.63,168.73
+PROD-2217,Notebook_217,Office Supplies,Notebook,934.96,495.84
+PROD-2218,Sofa_218,Furniture,Sofa,144.48,102.62
+PROD-2219,Smartphone_219,Electronics,Smartphone,127.69,95.33
+PROD-2220,Pen_220,Office Supplies,Pen,1065.24,558.62
+PROD-2221,Tablet_221,Electronics,Tablet,145.56,115.86
+PROD-2222,Headphones_222,Electronics,Headphones,573.92,350.78
+PROD-2223,Binder_223,Office Supplies,Binder,1222.94,959.0
+PROD-2224,Printer_224,Office Supplies,Printer,1479.28,1073.98
+PROD-2225,Printer_225,Office Supplies,Printer,576.86,302.88
+PROD-2226,Printer_226,Office Supplies,Printer,1170.18,781.12
+PROD-2227,Sofa_227,Furniture,Sofa,647.85,500.08
+PROD-2228,Laptop_228,Electronics,Laptop,184.57,119.56
+PROD-2229,Chair_229,Furniture,Chair,36.8,23.57
+PROD-2230,Table_230,Furniture,Table,103.33,55.35
+PROD-2231,Smartphone_231,Electronics,Smartphone,193.94,134.74
+PROD-2232,Pen_232,Office Supplies,Pen,1124.15,758.81
+PROD-2233,Table_233,Furniture,Table,1444.02,884.41
+PROD-2234,Headphones_234,Electronics,Headphones,442.85,336.82
+PROD-2235,Printer_235,Office Supplies,Printer,350.92,276.86
+PROD-2236,Binder_236,Office Supplies,Binder,37.99,30.05
+PROD-2237,Headphones_237,Electronics,Headphones,83.88,64.36
+PROD-2238,Laptop_238,Electronics,Laptop,801.0,639.11
+PROD-2239,Chair_239,Furniture,Chair,129.22,86.08
+PROD-2240,Tablet_240,Electronics,Tablet,1454.57,955.55
+PROD-2241,Laptop_241,Electronics,Laptop,951.51,674.36
+PROD-2242,Tablet_242,Electronics,Tablet,692.72,476.78
+PROD-2243,Table_243,Furniture,Table,884.79,681.6
+PROD-2244,Printer_244,Office Supplies,Printer,87.26,50.99
+PROD-2245,Laptop_245,Electronics,Laptop,1426.61,1094.32
+PROD-2246,Smartphone_246,Electronics,Smartphone,694.37,476.37
+PROD-2247,Table_247,Furniture,Table,430.52,239.56
+PROD-2248,Tablet_248,Electronics,Tablet,706.27,428.0
+PROD-2249,Pen_249,Office Supplies,Pen,883.81,462.52
+PROD-2250,Table_250,Furniture,Table,1462.1,1163.63
